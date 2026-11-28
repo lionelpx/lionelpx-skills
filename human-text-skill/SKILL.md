@@ -1,5 +1,5 @@
 ---
-name: text-human-skill
+name: human-text-skill
 description: Diagnostica, edita y compara textos para que se lean naturales, específicos y bien escritos, en español o inglés, sin cambiar su significado, cifras, citas ni referencias. Úsala siempre que la persona pida humanizar, naturalizar, quitar lo "de IA", revisar la redacción o mejorar la fluidez de un texto (ensayo, informe, informe de laboratorio, trabajo de investigación, artículo, correo, documento profesional o técnico), o diga que un texto "suena a IA", "suena robótico", "es genérico" o "tiene mucho relleno", aunque no mencione la IA. English - use whenever the user asks to humanize, de-AI, naturalize, polish or review the writing of a text, or says it sounds like ChatGPT, robotic, generic or padded. No la uses para traducir, resumir ni escribir contenido nuevo desde cero.
 ---
 
